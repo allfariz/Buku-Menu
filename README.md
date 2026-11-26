@@ -49,4 +49,4 @@ mbstring: tersedia
 Tidak ada kendala berarti pada minggu 9 dan 10. Semua uji sesuai harapan.
 
 ## Luaran
-Tautan repository: [link GitHub]
+Tautan repository: https://github.com/allfariz/Buku-Menu

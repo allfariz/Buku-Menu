@@ -48,5 +48,20 @@ mbstring: tersedia
 ## Kendala dan perbaikan
 Tidak ada kendala berarti pada minggu 9 dan 10. Semua uji sesuai harapan.
 
+### Minggu 11
+| ID | Tindakan | Harapan | Hasil aktual | Status |
+|----|----------|---------|--------------|--------|
+| W11-01 | Kirim nama Rani, kolom lain valid (versi satu kolom) | Nama: Rani | Tampil "Nama: Rani" | L |
+| W11-02 | Kirim nama "  Rani  " (versi satu kolom) | Spasi tepi hilang; Nama: Rani | Tampil "Nama: Rani", nilai $nama setelah trim: Rani | L |
+| W11-03 | Buka proses.php dari address bar | GET ditolak; status 405 | Tampil "Gunakan form untuk mengirim data." | L |
+| W11-04 | Ubah name nama jadi nama_lengkap lalu kirim | Nilai nama kosong | Nama tampil kosong; name sudah dipulihkan jadi "nama" | L |
+| W11-05 | Rani, rani@ex.com, pesan "hello" (versi tiga kolom) | Tiga nilai tampil sesuai isian | Tampil "Data berhasil diterima" dengan Nama, Email, Pesan sesuai isian | L |
+| W11-06 | Pesan `<b>Halo</b>` | Tag tampil literal, tidak tebal | Tampil sebagai teks "<b>Halo</b>", tidak menjadi tebal | L |
+| W11-07 | Pesan dua baris | Baris baru tetap terlihat | Kedua baris tampil terpisah | L |
+| W11-08 | Buka proses.php dari address bar | GET tetap ditolak | Tampil "Gunakan form untuk mengirim data." | L |
+
+## Kendala dan perbaikan
+Tidak ada kendala berarti pada minggu 11. Semua uji sesuai harapan.
+
 ## Luaran
 Tautan repository: https://github.com/allfariz/Buku-Menu
